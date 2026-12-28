@@ -94,7 +94,7 @@ If you use this code, please cite our preprint:
 Kondo, Y., Honda, N., for the Alzheimer's Disease Neuroimaging Initiative.  
 Spatially resolved mapping of tau amplification rates via differentiable simulation of prion-like propagation.  
 bioRxiv, 2026.  
-https://www.biorxiv.org/content/10.64898/2026.06.02.729568v1
+https://www.biorxiv.org/content/10.64898/2026.06.02.729568v2
 
 ```bibtex
 @article{kondo2026differentiabletau,
@@ -103,7 +103,7 @@ https://www.biorxiv.org/content/10.64898/2026.06.02.729568v1
   journal = {bioRxiv},
   year = {2026},
   doi = {10.64898/2026.06.02.729568},
-  url = {https://www.biorxiv.org/content/10.64898/2026.06.02.729568v1}
+  url = {https://www.biorxiv.org/content/10.64898/2026.06.02.729568v2}
 }
 ```
 ---
